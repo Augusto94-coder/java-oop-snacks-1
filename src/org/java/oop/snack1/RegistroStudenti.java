@@ -12,9 +12,9 @@ public class RegistroStudenti {
 
     public void aggiungiStudente(Studente s) {
         if (s == null) return;
-
-        // se l'array è pieno, lo espando
+  
         if (numeroStudenti == studenti.length) {
+            System.out.println("Array pieno! Creo un nuovo array di dimensione " + (studenti.length * 2));
             Studente[] nuovo = new Studente[studenti.length * 2];
             for (int i = 0; i < studenti.length; i++) {
                 nuovo[i] = studenti[i];
